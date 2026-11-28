@@ -1,0 +1,27 @@
+
+{
+    "greeting": {
+        "keywords": ["hello", "hi", "hey"],
+        "response": "Hello! Welcome to our customer support assistant."
+    },
+    "hours": {
+        "keywords": ["hours", "timing", "open", "close", "working time"],
+        "response": "Our business hours are Monday to Saturday, 9 AM to 6 PM."
+    },
+    "products": {
+        "keywords": ["product", "products", "items", "services"],
+        "response": "We offer laptops, smartphones, accessories and software services."
+    },
+    "price": {
+        "keywords": ["price", "cost", "rate", "amount"],
+        "response": "Our product prices depend on the model. Please specify the product."
+    },
+    "contact": {
+        "keywords": ["contact", "email", "phone", "support"],
+        "response": "You can contact our support team at support@example.com."
+    },
+    "thanks": {
+        "keywords": ["thanks", "thank you"],
+        "response": "You're welcome! Happy to help."
+    }
+}
